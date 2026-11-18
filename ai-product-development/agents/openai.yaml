@@ -1,0 +1,4 @@
+interface:
+  display_name: "人与 AI 协作研发"
+  short_description: "明确人与 AI 的分工，以真实证据推进功能开发、独立验收和协作复盘"
+  default_prompt: "使用 $ai-product-development 推进当前功能：明确用户结果和验收条件，自主实现，在关键取舍处让我介入，并按候选版本给出验收证据。"
