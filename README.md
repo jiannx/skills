@@ -6,11 +6,12 @@
 
 | Skill | 适用场景 |
 | --- | --- |
+| [agent-instruction-audit](agent-instruction-audit/SKILL.md) | 盘点并精简仓库中的智能体指令，优先将可执行规则转成机制，并用受控消融评估剩余文本。 |
 | [ai-product-development](ai-product-development/SKILL.md) | 明确人与 AI 的分工和验收条件，推进功能开发、独立验收或协作复盘。 |
 | [review-approach](review-approach/SKILL.md) | 校准问题定义，为复杂排障、重要方案取舍和反复返工找到可验证的下一步。 |
 | [obsidian-vault](obsidian-vault/SKILL.md) | 从任意启动目录查询个人 Obsidian 知识库、修改笔记或收藏链接。 |
 
-每个 Skill 使用同名目录，入口是 `SKILL.md`。安装或复制时保留整个目录，这样相对链接指向的参考资料也会一起带上。安装到使用端后，可以在 Codex 会话中用 `$ai-product-development` 或 `$review-approach` 调用。
+每个 Skill 使用同名目录，入口是 `SKILL.md`。安装或复制时保留整个目录，这样相对链接指向的参考资料也会一起带上。安装到使用端后，可以在 Codex 会话中用 `$agent-instruction-audit`、`$ai-product-development` 或 `$review-approach` 调用。
 
 ## 从其他目录访问个人知识库
 
